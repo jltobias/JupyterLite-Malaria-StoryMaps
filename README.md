@@ -2,7 +2,7 @@
 
 ![Atlas-style illustration of a mosquito beneath a globe centered on Africa, with a wetland in the background.](assets/malaria-atlas.jpg)
 
-[Project homepage](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/) · [Data sources](#data-sources-and-attributions) · [References](REFERENCES.md)
+[Project homepage](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/) · [Malaria maps on Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Malaria_maps) · [Data sources](#data-sources-and-attributions) · [References](REFERENCES.md)
 
 Where was malaria common a century ago, and where does it take the greatest toll today? This project is a browser-based atlas in development. The aim is to let readers follow a place through time, inspect the evidence behind a map, and reproduce a chart in a notebook.
 
@@ -31,6 +31,7 @@ The snapshot above uses WHO estimates. The following portals provide data for re
 | Our World in Data (OWID) | Historical context, interactive charts, and downloadable time series. | Max Roser and Hannah Ritchie wrote the overview. OWID processes the WHO incidence series distributed by the World Bank. Third-party data retain their source licenses. [Malaria overview](https://ourworldindata.org/malaria) · [Incidence chart and CSV](https://ourworldindata.org/grapher/incidence-of-malaria) |
 | UNICEF Data | Household survey indicators on malaria testing for children under five with fever and use of first-line antimalarial treatment. | UNICEF credits the underlying household surveys and licenses the dataset download. [Malaria dataset](https://data.unicef.org/resources/dataset/malaria/) · [Indicator definitions](https://data.unicef.org/topic/child-health/malaria/) · [CC BY 3.0 IGO](https://creativecommons.org/licenses/by/3.0/igo/) |
 | Humanitarian Data Exchange (HDX) | Country-level humanitarian datasets, including WHO health indicators for Kenya covering malaria incidence. | The UN Office for the Coordination of Humanitarian Affairs hosts HDX. Each record identifies its provider and license. [WHO’s HDX catalogue](https://data.humdata.org/en/organization/world-health-organization) · [Kenya health indicators](https://data.humdata.org/dataset/who-data-for-ken) |
+| Wikimedia Commons | Browse maps of malaria worldwide or explore the collection of maps of Africa. | For each map you reuse, credit the creator listed on its file page and follow that file’s license or public-domain notice. [Map collection](https://commons.wikimedia.org/wiki/Category:Malaria_maps) · [Commons reuse guide](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia) |
 
 Full citations for the report, articles, and incidence chart appear in [REFERENCES.md](REFERENCES.md).
 
