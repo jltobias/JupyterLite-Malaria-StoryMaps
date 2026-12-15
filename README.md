@@ -2,7 +2,7 @@
 
 ![Atlas-style illustration of a mosquito beneath a globe centered on Africa, with a wetland in the background.](assets/malaria-atlas.jpg)
 
-[Project homepage](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/) · [Malaria maps on Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Malaria_maps) · [Data sources](#data-sources-and-attributions) · [References](REFERENCES.md)
+[Project homepage](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/) · [Malaria Atlas Project explorer](https://data.malariaatlas.org/) · [Malaria maps on Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Malaria_maps) · [Data sources](#data-sources-and-attributions) · [References](REFERENCES.md)
 
 Where was malaria common a century ago, and where does it take the greatest toll today? This project is a browser-based atlas in development. The aim is to let readers follow a place through time, inspect the evidence behind a map, and reproduce a chart in a notebook.
 
