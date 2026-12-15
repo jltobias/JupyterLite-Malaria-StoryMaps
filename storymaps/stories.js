@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: CC0-1.0
 window.MALARIA_TOURS = [
   {
     id: "burden",
@@ -12,7 +13,7 @@ window.MALARIA_TOURS = [
         title: "The Abuja declaration",
         lon: 7.5,
         lat: 9.1,
-        text: "In April 2000, African leaders met in Abuja and set targets for getting treatment and insecticide-treated nets to people at risk. Nigeria opens the tour at about 402 new cases per 1,000 people at risk that year.",
+        text: "In April 2000, African leaders met in Abuja and set targets for getting treatment and insecticide-treated nets to people at risk. The declaration gives the tour a starting point for following Nigeria’s malaria burden over the next two decades.",
         sourceTitle: "The Abuja Declaration on Roll Back Malaria in Africa",
         sourceUrl: "https://au.int/sites/default/files/pages/32904-file-2000_abuja_declaration.pdf"
       },
@@ -48,7 +49,7 @@ window.MALARIA_TOURS = [
         title: "A national goal for elimination",
         lon: 79.1,
         lat: 23.4,
-        text: "India launched its national elimination framework in February 2016, setting a goal of ending local transmission by 2030. At the framework’s launch, the annual incidence estimate stood at about 6 new cases per 1,000 people at risk, down from about 22 in 2000.",
+        text: "India launched its national elimination framework in February 2016, setting a goal of ending local transmission by 2030. The country’s timeline lets readers follow malaria incidence before and after the framework’s launch.",
         sourceTitle: "National framework for malaria elimination in India 2016–2030",
         sourceUrl: "https://www.who.int/india/publications/m/item/national-framework-for-malaria-elimination-in-india-2016-2030"
       },

@@ -1,6 +1,6 @@
 # References
 
-These sources accompany the [project introduction](README.md) and the StoryMap tours. The [data source guide](README.md#data-sources-and-attributions) credits the portals and links to the datasets.
+These sources accompany the [project introduction](README.md) and the StoryMap tours. The [data source guide](README.md#data-sources-and-attributions) credits the portals and links to the datasets. See [public reuse](README.md#public-reuse) for the original CC0 materials and the terms for reusing third-party data and maps.
 
 ## StoryMap incidence data
 

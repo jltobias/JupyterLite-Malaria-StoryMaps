@@ -6,7 +6,7 @@
 
 [Malaria Atlas Project maps](https://data.malariaatlas.org/maps) · [MAP data platform](https://data.malariaatlas.org/) · [Historical malaria map (Our World in Data)](https://ourworldindata.org/malaria-past-prevalence) · [Wikimedia Commons map collection](https://commons.wikimedia.org/wiki/Category:Malaria_maps)
 
-[Project homepage](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/) · [Data sources](#data-sources-and-attributions) · [References](REFERENCES.md)
+[Project homepage](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/) · [Download CC0 stories and artwork (ZIP)](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/malaria-cc0.zip) · [Data sources](#data-sources-and-attributions) · [References](REFERENCES.md)
 
 How has malaria incidence changed in Nigeria since the Abuja declaration? When did Sri Lanka interrupt local transmission, and when did WHO certify it malaria-free? This browser atlas takes readers through those questions in two six-stop tours. Select a year on the timeline or a numbered map pin to open its story, country trend, and sources.
 
@@ -31,6 +31,17 @@ For a longer historical view, Hay and colleagues traced malaria’s range from a
 The World Health Organization (WHO) estimated **287 million cases** across 80 malaria-endemic countries and **634,000 deaths** worldwide. The corresponding rates were **64.2 cases per 1,000 people at risk** and **14.2 deaths per 100,000 people at risk**. [WHO, *World malaria report 2026*](https://www.who.int/publications/i/item/9789240127111) · [Global Health Observatory estimates](https://www.who.int/data/gho/data/themes/malaria)
 
 The WHO African Region accounted for about **94% of global cases** and **95% of global deaths**. Within that region, children under five accounted for about **75% of malaria deaths**. [WHO Global Health Observatory](https://www.who.int/data/gho/data/themes/malaria)
+
+## Public reuse
+
+The project dedicates its rights in the original tour narratives, documentation, StoryMap code, and AI-generated splash illustration to the public domain under **CC0 1.0 Universal**. You can copy, translate, adapt, and redistribute these materials, including commercially, without asking permission or giving attribution. The download contains both tours in Markdown and JSON, their source links, the cover image, and the dedication. [Download the CC0 collection](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/malaria-cc0.zip) · [CC0 summary](https://creativecommons.org/publicdomain/zero/1.0/) · [Full legal text](LICENSE)
+
+| When reusing | Terms and credit |
+| --- | --- |
+| Incidence values, including values shown on maps and charts | Credit the WHO Global Health Observatory and the World Bank’s *World Development Indicators*, link to CC BY 4.0, and describe any changes. The project reshaped indicator `SH.MLR.INCD.P3` into annual country series and displays rounded rates. [Indicator](https://data.worldbank.org/indicator/SH.MLR.INCD.P3) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [World Bank terms](https://datacatalog.worldbank.org/public-licenses#cc-by) |
+| Geographic boundaries | Natural Earth released the boundary data into the public domain. [Natural Earth terms](https://www.naturalearthdata.com/about/terms-of-use/) |
+| Bundled map libraries | Retain the copyright and permission notices when redistributing D3 or InternMap. D3 Geo also includes a GeographicLib MIT notice. [D3 Array notice](storymaps/vendor/d3-array-LICENSE.txt) · [D3 Geo and GeographicLib notices](storymaps/vendor/d3-geo-LICENSE.txt) · [InternMap notice](storymaps/vendor/internmap-LICENSE.txt) |
+| Linked maps, articles, images, and data portals | The original publishers specify reuse terms for their materials. The source guide below links to the relevant providers. Wikimedia Commons gives the creator and license on each file page. [Data sources and attributions](#data-sources-and-attributions) |
 
 ## Data sources and attributions
 
