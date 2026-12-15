@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123a40">
+  <meta name="description" content="Follow malaria incidence and elimination through two interactive map tours. Explore WHO estimates by country and year.">
+  <title>Malaria atlas · Map tours</title>
+  <link rel="stylesheet" href="atlas.css">
+  <script defer src="vendor/d3-array-3.2.4.min.js"></script>
+  <script defer src="vendor/d3-geo-3.1.1.min.js"></script>
+  <script defer src="stories.js"></script>
+  <script defer src="map.js"></script>
+  <script defer src="atlas.js"></script>
+</head>
+<body>
+  <a class="skip" href="#narrative">Skip to the story</a>
+  <header class="masthead">
+    <a class="brand" href="../"><span class="globe-mark" aria-hidden="true"></span>Malaria atlas</a>
+    <nav class="tour-nav" id="tours" aria-label="Map tours"></nav>
+    <a class="reference-link" href="../REFERENCES.html">References ↗</a>
+  </header>
+  <p id="loading" role="status">Loading the malaria atlas…</p>
+  <noscript><p>The interactive tours require JavaScript. Read the <a href="../">project introduction</a> or explore the <a href="https://data.malariaatlas.org/maps">Malaria Atlas Project maps</a>.</p></noscript>
+  <main id="atlas" hidden>
+    <section class="timeline" aria-labelledby="timeline-label">
+      <div class="timeline-heading"><h2 id="timeline-label">Tour timeline</h2><span id="timeline-dates"></span></div>
+      <div id="stops" role="group" aria-label="Select a dated stop"></div>
+    </section>
+    <div class="workspace">
+      <article class="story" id="narrative" tabindex="-1">
+        <div class="story-body">
+          <div class="folio"><span id="tour-name"></span><span id="position"></span></div>
+          <div class="dateline"><span id="stop-year"></span><span class="hairline"></span><span id="stop-place"></span></div>
+          <h1 id="stop-title"></h1>
+          <p id="stop-text"></p>
+          <figure class="trend">
+            <figcaption><span id="trend-title"></span><strong id="stop-rate"></strong></figcaption>
+            <p>New cases per 1,000 people at risk</p>
+            <svg id="trend-chart" viewBox="0 0 320 106" role="img"></svg>
+          </figure>
+          <div class="evidence"><h2>Sources for this stop</h2><a id="stop-source"></a><a id="series-source">WHO incidence series via the World Bank ↗</a></div>
+        </div>
+        <nav class="paging" aria-label="Story navigation"><button id="previous" type="button">← Previous</button><button id="next" type="button">Next stop →</button></nav>
+      </article>
+      <section class="map-panel" aria-label="Interactive malaria incidence map">
+        <header class="map-toolbar">
+          <div><h2>Malaria incidence</h2><span id="layer-year"></span></div>
+          <div class="view-switch" role="group" aria-label="Projection"><button id="flat" type="button">2D map</button><button id="globe" type="button">Globe</button></div>
+        </header>
+        <div class="map-stage">
+          <svg id="map" role="group" aria-label="Country incidence map with numbered tour stops"></svg>
+          <a class="read-stop" href="#narrative">Read this stop ↓</a>
+          <div class="map-tools" role="group" aria-label="Map controls">
+            <button id="zoom-in" type="button" title="Zoom in" aria-label="Zoom in">+</button>
+            <button id="zoom-out" type="button" title="Zoom out" aria-label="Zoom out">−</button>
+            <button id="rotate-left" type="button" title="Rotate left" aria-label="Rotate globe left" hidden>⟲</button>
+            <button id="rotate-right" type="button" title="Rotate right" aria-label="Rotate globe right" hidden>⟳</button>
+            <button id="reset-map" type="button" title="Reset view" aria-label="Reset map view">⌖</button>
+            <button id="full-screen" type="button" title="Full screen" aria-label="Enter full screen">⛶</button>
+          </div>
+        </div>
+        <div class="map-settings">
+          <div class="legend"><h3>New cases per 1,000 at risk</h3><div id="legend-items"></div></div>
+          <div class="explore-controls">
+            <div><label for="year">Map year <output id="year-value" for="year"></output></label><input type="range" id="year" step="1"></div>
+            <div><label for="country">Inspect a country or area</label><select id="country"></select></div>
+          </div>
+          <p class="reading" id="country-reading" aria-live="polite"></p>
+        </div>
+        <footer class="credits"><span>Incidence: <a href="https://data.worldbank.org/indicator/SH.MLR.INCD.P3">WHO via World Bank</a></span><span>Boundaries: <a href="https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/">Natural Earth</a></span></footer>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

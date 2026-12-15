@@ -24,11 +24,14 @@ jobs:
         with:
           source: .
           destination: ./_site
-      - name: Check the published pages and splash image
+      - name: Check the published pages and StoryMap assets
         run: |
           test -s _site/index.html
           test -s _site/REFERENCES.html
           test -s _site/assets/malaria-atlas.jpg
+          for file in index.html atlas.css atlas.js map.js stories.js data/incidence.json data/world.geojson vendor/d3-array-3.2.4.min.js vendor/d3-geo-3.1.1.min.js; do
+            test -s "_site/storymaps/$file" || exit 1
+          done
       - uses: actions/upload-pages-artifact@v3
 
   deploy:

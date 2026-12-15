@@ -2,18 +2,29 @@
 
 ![Atlas-style illustration of a mosquito beneath a globe centered on Africa, with a wetland in the background.](assets/malaria-atlas.jpg)
 
+**Open a StoryMap** · [Changing burden, 2000–2024](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/storymaps/#tour=burden) · [Elimination milestones, 2007–2024](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/storymaps/#tour=elimination) · [Explore the globe](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/storymaps/#tour=burden&view=globe)
+
 [Malaria Atlas Project maps](https://data.malariaatlas.org/maps) · [MAP data platform](https://data.malariaatlas.org/) · [Historical malaria map (Our World in Data)](https://ourworldindata.org/malaria-past-prevalence) · [Wikimedia Commons map collection](https://commons.wikimedia.org/wiki/Category:Malaria_maps)
 
 [Project homepage](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/) · [Data sources](#data-sources-and-attributions) · [References](REFERENCES.md)
 
-Where was malaria common a century ago, and where does it take the greatest toll today? This project is a browser-based atlas in development. The aim is to let readers follow a place through time, inspect the evidence behind a map, and reproduce a chart in a notebook.
+How has malaria incidence changed in Nigeria since the Abuja declaration? When did Sri Lanka interrupt local transmission, and when did WHO certify it malaria-free? This browser atlas takes readers through those questions in two six-stop tours. Select a year on the timeline or a numbered map pin to open its story, country trend, and sources.
 
-## What we plan to build
+## Inside the StoryMaps
+
+- **Changing burden** follows six public health decisions, from the 2000 Abuja declaration to Mozambique’s 2024 vaccine introduction. Each stop pairs the decision with the national incidence estimate for that year. [Sources for all six stops](REFERENCES.md#changing-burden)
+- **Elimination milestones** follows six WHO certifications, from the United Arab Emirates in 2007 to Egypt in 2024. The dates mark certification. Each story explains the local history behind it. [Certification sources](REFERENCES.md#elimination-milestones)
+- **Explore a year or country.** Switch between the 2D map and the rotatable globe, adjust the map year, or inspect a country by name. The colors show annual new cases per 1,000 people at risk. Hatched areas have no published estimate for that year. The country picker includes small island states omitted by the map scale. Copy the browser address to share a stop, projection, country, and year. [Incidence series and data vintage](REFERENCES.md#storymap-incidence-data)
+
+The layout takes its cue from the Ebola StoryMaps project’s timeline, numbered pins, and side-by-side story panel. The malaria tours use original narratives, country-level data, and locally bundled map layers. [Ebola StoryMaps project](https://github.com/jltobias/JupyterLite-Ebola-1976-2026-StoryMaps)
+
+## Planned additions
 
 - **Jupyter Book.** Illustrated chapters will walk readers through the maps and explain what each indicator measures. The book will use publishing tools from the Jupyter Book Project. [Jupyter Book guide](https://jupyterbook.org/stable/) · [Project Jupyter et al., 2025](https://doi.org/10.25080/hwcj9957)
 - **JupyterLite lab.** Readers will be able to open a notebook in their browser, select countries and years, and plot new malaria cases per 1,000 people at risk. The browser environment comes from the JupyterLite contributors. [JupyterLite documentation](https://jupyterlite.readthedocs.io/en/stable/)
-- **Story maps with a timeline.** A reader will be able to step through dated maps and see how malaria’s geographic range changed. Hay and colleagues traced that range from around 1900 to 2002. Max Roser digitized their first figure for Our World in Data, showing where and when malaria receded. [Hay et al., 2004](https://pubmed.ncbi.nlm.nih.gov/15172341/) · [Roser, 2019](https://ourworldindata.org/malaria-past-prevalence)
-- **2D maps, 3D maps, and globes.** A 2D map will let readers compare country rates for the same year. A 3D view will show regional patterns against terrain, and a rotatable globe will put each region in its worldwide context.
+- **3D terrain map.** A regional terrain view is planned alongside the live globe.
+
+For a longer historical view, Hay and colleagues traced malaria’s range from around 1900 to 2002. Max Roser digitized their first figure for Our World in Data. [Hay et al., 2004](https://pubmed.ncbi.nlm.nih.gov/15172341/) · [Roser, 2019](https://ourworldindata.org/malaria-past-prevalence)
 
 ## Global malaria in 2025
 
@@ -23,7 +34,9 @@ The WHO African Region accounted for about **94% of global cases** and **95% of 
 
 ## Data sources and attributions
 
-The snapshot above uses WHO estimates. The following portals provide data for readers to explore while the book, lab, and maps are in development.
+The tours use WHO incidence estimates from the World Bank’s November 2026 database release, which covers 2000–2024. The 2025 snapshot above comes from the separate *World malaria report 2026*. The World Bank series preserves missing observations, including gaps after certification. Tour pins mark approximate places mentioned in the stories. [Bundled incidence data](storymaps/data/incidence.json) · [Publication citations and story sources](REFERENCES.md)
+
+The country boundaries come from Natural Earth’s public-domain 1:110m Admin 0 countries dataset, version 5.1.1. The maps use Mike Bostock’s D3 Geo, D3 Array, and bundled InternMap code. [Natural Earth boundaries](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/) · [Natural Earth terms](https://www.naturalearthdata.com/about/terms-of-use/) · [D3 Geo](https://github.com/d3/d3-geo) · [D3 Geo license](storymaps/vendor/d3-geo-LICENSE.txt) · [D3 Array license](storymaps/vendor/d3-array-LICENSE.txt) · [InternMap license](storymaps/vendor/internmap-LICENSE.txt)
 
 | Source | What readers can explore | Credit and access |
 | --- | --- | --- |
