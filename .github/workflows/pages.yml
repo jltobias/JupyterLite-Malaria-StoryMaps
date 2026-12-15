@@ -28,19 +28,24 @@ jobs:
         run: |
           stage="$RUNNER_TEMP/malaria-cc0"
           node scripts/build-reuse-package.cjs "$stage"
+          cp -R _site "$RUNNER_TEMP/public"
+          cp LICENSE "$RUNNER_TEMP/public/LICENSE"
           cd "$stage"
-          zip -q "$GITHUB_WORKSPACE/_site/malaria-cc0.zip" LICENSE stories.md stories.json malaria-atlas.jpg
+          zip -q "$RUNNER_TEMP/public/malaria-cc0.zip" LICENSE stories.md stories.json malaria-atlas.jpg
       - name: Check the published pages and StoryMap assets
+        working-directory: ${{ runner.temp }}/public
         run: |
-          test -s _site/index.html
-          test -s _site/REFERENCES.html
-          test -s _site/LICENSE
-          unzip -tq _site/malaria-cc0.zip
-          test -s _site/assets/malaria-atlas.jpg
+          test -s index.html
+          test -s REFERENCES.html
+          test -s LICENSE
+          unzip -tq malaria-cc0.zip
+          test -s assets/malaria-atlas.jpg
           for file in index.html atlas.css atlas.js map.js stories.js data/incidence.json data/world.geojson vendor/d3-array-3.2.4.min.js vendor/d3-geo-3.1.1.min.js; do
-            test -s "_site/storymaps/$file" || exit 1
+            test -s "storymaps/$file" || exit 1
           done
       - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/public
 
   deploy:
     needs: build
