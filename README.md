@@ -2,7 +2,9 @@
 
 ![Atlas-style illustration of a mosquito beneath a globe centered on Africa, with a wetland in the background.](assets/malaria-atlas.jpg)
 
-[Project homepage](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/) · [Malaria Atlas Project explorer](https://data.malariaatlas.org/) · [Malaria maps on Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Malaria_maps) · [Data sources](#data-sources-and-attributions) · [References](REFERENCES.md)
+[Malaria Atlas Project maps](https://data.malariaatlas.org/maps) · [MAP data platform](https://data.malariaatlas.org/) · [Historical malaria map (Our World in Data)](https://ourworldindata.org/malaria-past-prevalence) · [Wikimedia Commons map collection](https://commons.wikimedia.org/wiki/Category:Malaria_maps)
+
+[Project homepage](https://jltobias.github.io/JupyterLite-Malaria-StoryMaps/) · [Data sources](#data-sources-and-attributions) · [References](REFERENCES.md)
 
 Where was malaria common a century ago, and where does it take the greatest toll today? This project is a browser-based atlas in development. The aim is to let readers follow a place through time, inspect the evidence behind a map, and reproduce a chart in a notebook.
 
@@ -10,7 +12,7 @@ Where was malaria common a century ago, and where does it take the greatest toll
 
 - **Jupyter Book.** Illustrated chapters will walk readers through the maps and explain what each indicator measures. The book will use publishing tools from the Jupyter Book Project. [Jupyter Book guide](https://jupyterbook.org/stable/) · [Project Jupyter et al., 2025](https://doi.org/10.25080/hwcj9957)
 - **JupyterLite lab.** Readers will be able to open a notebook in their browser, select countries and years, and plot new malaria cases per 1,000 people at risk. The browser environment comes from the JupyterLite contributors. [JupyterLite documentation](https://jupyterlite.readthedocs.io/en/stable/)
-- **Story maps with a timeline.** A reader will be able to step through dated maps and see how malaria’s geographic range changed. One starting point is the historical reconstruction by Hay and colleagues, which traces that range from around 1900 to 2002. [Hay et al., 2004](https://pubmed.ncbi.nlm.nih.gov/15172341/)
+- **Story maps with a timeline.** A reader will be able to step through dated maps and see how malaria’s geographic range changed. Hay and colleagues traced that range from around 1900 to 2002. Max Roser digitized their first figure for Our World in Data, showing where and when malaria receded. [Hay et al., 2004](https://pubmed.ncbi.nlm.nih.gov/15172341/) · [Roser, 2019](https://ourworldindata.org/malaria-past-prevalence)
 - **2D maps, 3D maps, and globes.** A 2D map will let readers compare country rates for the same year. A 3D view will show regional patterns against terrain, and a rotatable globe will put each region in its worldwide context.
 
 ## Global malaria in 2025
