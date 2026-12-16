@@ -1,0 +1,71 @@
+Third-party notices for the GitHub Pages documentation interface
+
+The generated homepage and references page use the following software and
+icon. Carry these notices when redistributing those pages and their assets.
+
+Primer Jekyll theme 0.6.0, including its page layout and compiled stylesheet
+Copyright (c) 2016-2017 GitHub, Inc. (MIT)
+https://github.com/pages-themes/primer/blob/v0.6.0/LICENSE.md
+https://github.com/pages-themes/primer/blob/v0.6.0/_layouts/default.html
+https://github.com/pages-themes/primer/blob/v0.6.0/_sass/jekyll-theme-primer.scss
+
+Primer CSS packages bundled in the theme
+Copyright (c) 2019 GitHub Inc. (MIT)
+https://github.com/pages-themes/primer/blob/v0.6.0/package-lock.json
+The LICENSE file is included in each published package.
+https://registry.npmjs.org/primer-base/-/primer-base-1.9.2.tgz
+https://registry.npmjs.org/primer-layout/-/primer-layout-1.6.2.tgz
+https://registry.npmjs.org/primer-markdown/-/primer-markdown-3.7.13.tgz
+https://registry.npmjs.org/primer-support/-/primer-support-4.7.2.tgz
+https://registry.npmjs.org/primer-utilities/-/primer-utilities-4.14.4.tgz
+
+Normalize.css 4.1.1, included through Primer Base
+Copyright © Nicolas Gallagher and Jonathan Neal (MIT)
+https://github.com/necolas/normalize.css/blob/4.1.1/LICENSE.md
+
+Rouge GitHub syntax colors, included in the theme's rouge.scss
+Copyright (c) 2012 Jeanine Adkisson. (MIT)
+https://github.com/pages-themes/primer/blob/v0.6.0/_sass/rouge.scss
+https://github.com/rouge-ruby/rouge/blob/v1.11.1/lib/rouge/themes/github.rb
+https://github.com/rouge-ruby/rouge/blob/v1.11.1/LICENSE
+
+AnchorJS 4.1.0, loaded from cdnjs for links to headings
+Copyright (c) 2017 Bryan Braun (MIT)
+https://github.com/bryanbraun/anchorjs/blob/4.1.0/anchor.min.js
+https://github.com/bryanbraun/anchorjs/tree/4.1.0#license
+
+UMD returnExports module wrapper adapted in AnchorJS
+Copyright (c) 2014 the UMD contributors. (MIT)
+https://github.com/umdjs/umd/graphs/contributors
+https://github.com/umdjs/umd/blob/master/templates/returnExports.js
+https://github.com/umdjs/umd/blob/master/LICENSE.md
+
+MIT permission and warranty notice for the components above
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Heading-link icon
+
+“Link” from IcoMoon Free by Keyamoon. Used under Creative Commons
+Attribution 4.0 International. AnchorJS scales the glyph and embeds it
+in its own subset font. The Pages theme loads that script as distributed.
+https://github.com/Keyamoon/IcoMoon-Free/blob/d006795/SVG/204-link.svg
+https://github.com/Keyamoon/IcoMoon-Free/blob/d006795/License.txt
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/bryanbraun/anchorjs/blob/4.1.0/anchor.js

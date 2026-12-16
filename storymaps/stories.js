@@ -14,7 +14,7 @@ window.MALARIA_TOURS = [
         lon: 7.5,
         lat: 9.1,
         text: "In April 2000, African leaders met in Abuja and set targets for getting treatment and insecticide-treated nets to people at risk. The declaration gives the tour a starting point for following Nigeria’s malaria burden over the next two decades.",
-        sourceTitle: "The Abuja Declaration on Roll Back Malaria in Africa",
+        sourceTitle: "African Heads of State and Government, Abuja Declaration (2000), §3",
         sourceUrl: "https://au.int/sites/default/files/pages/32904-file-2000_abuja_declaration.pdf"
       },
       {
@@ -26,7 +26,7 @@ window.MALARIA_TOURS = [
         lon: 32.4,
         lat: 1.3,
         text: "Between 2002 and 2004, Ugandan monitoring sites found that the standard malaria treatment was failing more often. In 2004 the ministry chose artemisinin-based combination therapy as the first-line treatment for uncomplicated malaria.",
-        sourceTitle: "Uganda National Malaria Control Policy, 2011",
+        sourceTitle: "Uganda Ministry of Health, National Malaria Control Policy (2011), §1.1",
         sourceUrl: "https://library.health.go.ug/sites/default/files/resources/Uganda%20National%20Malaria%20Control%20Policy%202011.pdf#page=6"
       },
       {
@@ -38,7 +38,7 @@ window.MALARIA_TOURS = [
         lon: -14.5,
         lat: 14.5,
         text: "In 2007 Senegal began introducing rapid malaria tests in public health centres and posts. A patient with fever could now have a diagnosis confirmed on site. This change matters when comparing clinic reports across years. The map uses WHO’s estimate of new cases in the population at risk.",
-        sourceTitle: "World malaria report 2010, Senegal case study",
+        sourceTitle: "WHO, World malaria report 2010, box 5.1 (p. 26)",
         sourceUrl: "https://www.who.int/publications/i/item/9789241564106"
       },
       {
@@ -50,7 +50,7 @@ window.MALARIA_TOURS = [
         lon: 79.1,
         lat: 23.4,
         text: "India launched its national elimination framework in February 2016, setting a goal of ending local transmission by 2030. The country’s timeline lets readers follow malaria incidence before and after the framework’s launch.",
-        sourceTitle: "National framework for malaria elimination in India 2016–2030",
+        sourceTitle: "Government of India, National framework for malaria elimination in India 2016–2030",
         sourceUrl: "https://www.who.int/india/publications/m/item/national-framework-for-malaria-elimination-in-india-2016-2030"
       },
       {
@@ -62,8 +62,8 @@ window.MALARIA_TOURS = [
         lon: -47.9,
         lat: -15.8,
         text: "Brazil presented its elimination plan in Brasília in May 2022. It set separate targets for reaching zero malaria deaths by 2030 and ending local transmission by 2035. The incidence map follows a third measure, the annual rate of new cases among people at risk.",
-        sourceTitle: "PAHO on Brazil’s national elimination plan (Portuguese)",
-        sourceUrl: "https://www.paho.org/en/node/87046"
+        sourceTitle: "PAHO, Brazil’s malaria elimination plan (May 12, 2022, in Portuguese)",
+        sourceUrl: "https://www.paho.org/pt/noticias/12-5-2022-brasil-lanca-plano-nacional-para-eliminacao-da-malaria-no-pais-com-apoio-da-opas"
       },
       {
         id: "mozambique-2024",
@@ -73,7 +73,7 @@ window.MALARIA_TOURS = [
         title: "Vaccination begins in Zambézia",
         lon: 36.9,
         lat: -16.4,
-        text: "Mozambique began introducing the R21 malaria vaccine in August 2024. The first phase covered 22 districts in Zambézia province. The map gives the national incidence estimate for that year. Measuring the impact of the rollout would require follow-up in the districts where children received the vaccine.",
+        text: "Mozambique began introducing the R21 malaria vaccine in August 2024. The first phase targeted 22 districts in Zambézia province. The map gives the national incidence estimate for that year. Measuring the impact of the rollout would require follow-up in the districts where children received the vaccine.",
         sourceTitle: "WHO Africa on the 2024 vaccine introduction",
         sourceUrl: "https://www.afro.who.int/countries/mozambique/news/mozambique-introduces-r21-vaccine-bolstering-malaria-control-efforts"
       }

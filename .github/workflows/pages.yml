@@ -40,8 +40,12 @@ jobs:
           test -s LICENSE
           unzip -tq malaria-cc0.zip
           test -s assets/malaria-atlas.jpg
+          cmp "$GITHUB_WORKSPACE/assets/pages-notices.txt" assets/pages-notices.txt
           for file in index.html atlas.css atlas.js map.js stories.js data/incidence.json data/world.geojson vendor/d3-array-3.2.4.min.js vendor/d3-geo-3.1.1.min.js; do
             test -s "storymaps/$file" || exit 1
+          done
+          for notice in d3-array-LICENSE.txt d3-geo-LICENSE.txt internmap-LICENSE.txt; do
+            cmp "$GITHUB_WORKSPACE/storymaps/vendor/$notice" "storymaps/vendor/$notice"
           done
       - uses: actions/upload-pages-artifact@v3
         with:

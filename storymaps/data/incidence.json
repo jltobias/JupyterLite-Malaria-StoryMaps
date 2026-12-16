@@ -1,5 +1,22 @@
 {
-  "metadata": {"indicator":"SH.MLR.INCD.P3","title":"Incidence of malaria (per 1,000 population at risk)","unit":"New malaria cases per 1,000 population at risk per year","source":"World Health Organization, Global Health Observatory / World Health Statistics","publisher":"World Bank, World Development Indicators","sourceUrl":"https://data.worldbank.org/indicator/SH.MLR.INCD.P3","observationsUrl":"https://api.worldbank.org/v2/country/all/indicator/SH.MLR.INCD.P3?format=json\u0026source=2\u0026date=2000:2026\u0026per_page=20000","economiesUrl":"https://api.worldbank.org/v2/country?format=json\u0026per_page=400","license":"CC BY 4.0","licenseUrl":"https://creativecommons.org/licenses/by/4.0/","retrieved":"2026-12-15","databaseUpdated":"2026-11-11","notes":"Series retain the published rates. A null denotes an unavailable estimate. Country and economy codes follow the World Bank. The World series is the published WLD aggregate."},
+  "metadata": {
+    "indicator": "SH.MLR.INCD.P3",
+    "title": "Incidence of malaria (per 1,000 population at risk)",
+    "unit": "New malaria cases per 1,000 population at risk per year",
+    "source": "World Health Organization, Global Health Observatory / World Health Statistics",
+    "publisher": "World Bank, World Development Indicators",
+    "sourceUrl": "https://data.worldbank.org/indicator/SH.MLR.INCD.P3",
+    "observationsUrl": "https://api.worldbank.org/v2/country/all/indicator/SH.MLR.INCD.P3?format=json&source=2&date=2000:2026&per_page=20000",
+    "economiesUrl": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "retrieved": "2026-12-15",
+    "databaseUpdated": "2026-11-11",
+    "notes": "Series retain the published rates. A null denotes an unavailable estimate. Country and economy codes follow the World Bank. The World series is the published WLD aggregate.",
+    "attribution": "The World Bank: World Development Indicators, Incidence of malaria (per 1,000 population at risk) (SH.MLR.INCD.P3): World Health Organization, Global Health Observatory Data Repository/World Health Statistics.",
+    "termsUrl": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+    "changes": "The project selected 2000–2024, grouped the published observations by economy in year order and stored missing estimates as null. The map and charts round rates for display."
+  },
   "years": [2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024],
   "countries": {
     "ABW": {"name":"Aruba","values":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
